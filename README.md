@@ -1,5 +1,5 @@
 ### About me 
-- 👋 Hi, I’m Adrian
+- 👋 Hi, I’m Adrian, more than 10 years in IT
 - 👀 I work on and am passionate about DevOps solutions.
 - 🌱 I’m currently learning CI/CD and AI 
 
