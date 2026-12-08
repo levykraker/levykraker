@@ -1,7 +1,7 @@
 ### About me 
 - 👋 Hi, I’m Adrian
 - 👀 I work on and am passionate about DevOps solutions.
-- 🌱 I’m currently learning CI/CD
+- 🌱 I’m currently learning CI/CD and AI 
 
 
 <!---
@@ -12,16 +12,18 @@ You can click the Preview link to take a look at your changes.
 
 ### 🛠 Skills/Tools
 ![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=white&style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure-00AEEF?&logoColor=white&style=for-the-badge)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white&style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge)
 ![Proxmox](https://img.shields.io/badge/Proxmox-orange?logo=proxmox&logoColor=white&style=for-the-badge)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white&style=for-the-badge)
 ![AWX](https://img.shields.io/badge/AWX-000000?logo=ansible&logoColor=white&style=for-the-badge)
+![Grafana](https://img.shields.io/badge/grafana-F46800?logo=grafana&logoColor=white&style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white&style=for-the-badge)
-
+![Claude](https://img.shields.io/badge/claude-orange?logo=claude&logoColor=white&style=for-the-badge)
 
 
 
