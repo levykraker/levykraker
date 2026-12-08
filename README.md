@@ -24,7 +24,7 @@ You can click the Preview link to take a look at your changes.
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white&style=for-the-badge)
 ![Claude](https://img.shields.io/badge/claude-orange?logo=claude&logoColor=white&style=for-the-badge)
-
+![GitHub Copilot](https://img.shields.io/badge/github_copilot-black?logo=githubcopilot&logoColor=white&style=for-the-badge)
 
 
 ### ☁️ Certifications
